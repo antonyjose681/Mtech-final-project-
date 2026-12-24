@@ -43,4 +43,4 @@ An affordable, real-time **Edge AI** driver safety system deployed directly on a
 ## Author
 
 **Antony Jose** — Embedded Systems, VLSI & Edge AI Engineer  
-Portfolio: [antonyjose681.github.io](https://antonyjose681.github.io) · GitHub: [@antonyjose681](https://github.com/antonyjose681)
+GitHub: [@antonyjose681](https://github.com/antonyjose681)
