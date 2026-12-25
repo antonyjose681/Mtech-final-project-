@@ -3,8 +3,6 @@
 > **M.Tech Final Year Thesis — VLSI & Embedded Systems**  
 > Department of Electronics and Communication Engineering, Govt. Model Engineering College (MEC), Thrikkakara
 
-> **12-Slide Technical Portfolio Case Study:** [**Open PDF Directly in Browser**](https://github.com/antonyjose681/driver-drowsiness-collision-avoidance-openmv/blob/main/ANTONY_Drowsiness_Detection_ADAS_Portfolio.pdf) · [**Download Editable PPTX**](https://github.com/antonyjose681/driver-drowsiness-collision-avoidance-openmv/raw/main/ANTONY_Drowsiness_Detection_ADAS_Portfolio.pptx)
-
 An affordable, real-time **Edge AI** driver safety system deployed directly on an **STM32H743II** microcontroller (**OpenMV H7 Plus**) that combines lightweight **TensorFlow Lite CNN** eye-state classification with **Benewake TF-Luna ToF LiDAR** obstacle sensing.
 
 ## Key Engineering Highlights
@@ -33,7 +31,6 @@ An affordable, real-time **Edge AI** driver safety system deployed directly on a
 
 ## Repository Contents
 
-- `ANTONY_Drowsiness_Detection_ADAS_Portfolio.pdf` / `.pptx` — Updated 12-slide technical architecture & evaluation case study (browser-ready PDF + editable PPTX)
 - `Copy_of_model_on_15th.ipynb` — CNN architecture, data augmentation, training/evaluation metrics, and `.h5` → `.tflite` conversion notebook
 - `Schematic_OpenMV_2025-04-11.png` — Hardware interconnection schematic
 - `Majorprojectreport.pdf` — Complete M.Tech thesis report
@@ -42,5 +39,5 @@ An affordable, real-time **Edge AI** driver safety system deployed directly on a
 
 ## Author
 
-**Antony Jose** — Embedded Systems, VLSI & Edge AI Engineer  
-GitHub: [@antonyjose681](https://github.com/antonyjose681)
+**Antony Jose** — Embedded Systems & VLSI Engineer  
+LinkedIn: [Antony Jose](https://www.linkedin.com/in/antony-jose-a66472134) · GitHub: [@antonyjose681](https://github.com/antonyjose681)
